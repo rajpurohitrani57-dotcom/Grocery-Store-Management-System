@@ -3,6 +3,7 @@ const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
 const path = require("path");
+app.use(express.static(path.join(__dirname, "frontend")));
 
 const app = express();
 
