@@ -7,6 +7,8 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+const path = require("path");
+app.use(express.static(path.join(__dirname, "frontend")));
 
 // Connect to MongoDB and reuse the connection
 let connectionPromise;
@@ -55,7 +57,7 @@ app.use("/api/categories", categoryRoutes);
 app.use("/api/suppliers", supplierRoutes);
 
 app.get("/", (req, res) => {
-    res.send("Grocery Store Management System API is Running!");
+     res.sendFile(path.join(__dirname, "frontend", "index.html"));
 });
 
 // Export for Vercel
