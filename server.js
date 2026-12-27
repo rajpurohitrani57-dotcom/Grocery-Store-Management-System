@@ -5,12 +5,11 @@ const cors = require("cors");
 
 const app = express();
 
-// Middleware
 app.use(cors());
 app.use(express.json());
 
 // MongoDB Connection
-mongoose.connect("mongodb://127.0.0.1:27017/GroceryStoreDB")
+mongoose.connect(process.env.MONGO_URI)
     .then(() => {
         console.log("MongoDB Connected Successfully");
     })
@@ -37,9 +36,16 @@ app.get("/", (req, res) => {
     res.send("Grocery Store Management System API is Running!");
 });
 
-// Start Server
-const PORT = 5000;
+// Export Express app for Vercel
+module.exports = app;
 
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
+// Local development
+if (require.main === module) {
+    mongoose.connect(process.env.MONGO_URI)
+        .then(() => console.log("MongoDB Connected Successfully"))
+        .catch((error) => console.log("MongoDB Connection Error:", error));
+
+    app.listen(5000, () => {
+        console.log("Server running on port 5000");
+    });
+}
