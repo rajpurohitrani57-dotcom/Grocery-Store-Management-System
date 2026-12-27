@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshMart | Grocery Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" onclick="showSection('dashboard'); return false;">
+        <span class="brand-mark">✳</span>
+        <span>fresh<span class="brand-dark">mart</span><small>GROCERY & DAILY NEEDS</small></span>
+      </a>
+
+      <div class="side-label">MENU</div>
+      <nav class="side-nav">
+        <button class="nav-link active" data-section="dashboard" onclick="showSection('dashboard')"><span>⌂</span> Overview</button>
+        <button class="nav-link" data-section="products" onclick="showSection('products')"><span>▦</span> Products</button>
+        <button class="nav-link" data-section="categories" onclick="showSection('categories')"><span>▤</span> Categories</button>
+        <button class="nav-link" data-section="customers" onclick="showSection('customers')"><span>♙</span> Customers</button>
+        <button class="nav-link" data-section="orders" onclick="showSection('orders')"><span>▣</span> Orders</button>
+        <button class="nav-link" data-section="suppliers" onclick="showSection('suppliers')"><span>♧</span> Suppliers</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Fresh picks, every day.</strong>
+          <p>Your everyday grocery store, all in one place.</p>
+          <button onclick="showSection('products')">Explore products <span>→</span></button>
+        </div>
+        <div class="side-foot">FRESHMART STORE SYSTEM <span>•</span> v1.0</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">✳</span> fresh<span class="brand-dark">mart</span></div>
+        <div class="breadcrumb"><span>Store</span><b>/</b><strong id="pageTitle">Overview</strong></div>
+        <div class="top-actions">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Search products..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="cart-top-button" onclick="showSection('cart')" aria-label="Open shopping cart">
+            <span>🛒</span><span class="cart-button-text">Cart</span><b id="cartCount">0</b>
+          </button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section id="dashboard" class="store-section">
+          <div class="hero">
+            <div class="hero-content">
+              <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBOURHOOD GROCERY STORE</span>
+              <h1>Good food.<br><em>Good mood.</em></h1>
+              <p>Everything you need for your home, fresh and ready for your everyday routine.</p>
+              <button class="primary-button" onclick="showSection('products')">Shop all products <span>→</span></button>
+              <div class="hero-note"><span>✦</span> Everyday essentials, made simple.</div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="hero-circle"></div>
+              <div class="hero-bag">🛍️</div>
+              <div class="float-item float-one">🥑</div>
+              <div class="float-item float-two">🍊</div>
+              <div class="float-item float-three">🥛</div>
+              <div class="hero-sticker">FRESH<br>FINDS<br><span>✳</span></div>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-icon green">▦</div><div><span>Total products</span><strong id="statProducts">—</strong><small>In your store</small></div></article>
+            <article class="stat-card"><div class="stat-icon peach">♙</div><div><span>Customers</span><strong id="statCustomers">—</strong><small>Registered customers</small></div></article>
+            <article class="stat-card"><div class="stat-icon lavender">▣</div><div><span>Total orders</span><strong id="statOrders">—</strong><small>Recorded orders</small></div></article>
+            <article class="stat-card"><div class="stat-icon yellow">▤</div><div><span>Categories</span><strong id="statCategories">—</strong><small>Shop by category</small></div></article>
+          </div>
+
+          <div class="section-heading">
+            <div><span class="eyebrow">BROWSE THE STORE</span><h2>Shop by category</h2><p>Find your everyday favourites.</p></div>
+            <button class="text-button" onclick="showSection('categories')">View all categories <span>→</span></button>
+          </div>
+          <div id="homeCategories" class="category-grid"></div>
+
+          <div class="section-heading product-heading">
+            <div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Popular products</h2><p>A few essentials to get you started.</p></div>
+            <button class="text-button" onclick="showSection('products')">View all products <span>→</span></button>
+          </div>
+          <div id="featuredProducts" class="product-grid"></div>
+        </section>
+
+        <section id="products" class="store-section hidden">
+          <div class="page-intro">
+            <div><span class="eyebrow">THE FRESHMART SHELF</span><h1>All products</h1><p>Browse your grocery essentials and add your favourites to the cart.</p></div>
+            <span class="result-count" id="productResultCount"></span>
+          </div>
+          <div class="filter-row">
+            <div id="productFilters" class="filter-chips"></div>
+            <select id="sortProducts" class="sort-select" aria-label="Sort products">
+              <option value="default">Sort: Recommended</option>
+              <option value="price-low">Price: Low to high</option>
+              <option value="price-high">Price: High to low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+          <div id="productList" class="product-grid"></div>
+        </section>
+
+        <section id="categories" class="store-section hidden">
+          <div class="page-intro"><div><span class="eyebrow">ORGANISED FOR EASY SHOPPING</span><h1>Categories</h1><p>Choose a category to explore the products in it.</p></div></div>
+          <div id="categoryList" class="category-grid category-grid-large"></div>
+        </section>
+
+        <section id="customers" class="store-section hidden">
+          <div class="page-intro"><div><span class="eyebrow">YOUR STORE COMMUNITY</span><h1>Customers</h1><p>Customer details loaded directly from your database.</p></div><span class="result-count" id="customerCount"></span></div>
+          <div id="customerList" class="people-grid"></div>
+        </section>
+
+        <section id="orders" class="store-section hidden">
+          <div class="page-intro"><div><span class="eyebrow">STORE ACTIVITY</span><h1>Orders</h1><p>Review order details, items and payment status.</p></div><span class="result-count" id="orderCount"></span></div>
+          <div class="table-wrap"><table class="orders-table"><thead><tr><th>ORDER</th><th>CUSTOMER</th><th>ITEMS</th><th>DATE</th><th>TOTAL</th><th>PAYMENT</th></tr></thead><tbody id="orderList"></tbody></table></div>
+        </section>
+
+        <section id="suppliers" class="store-section hidden">
+          <div class="page-intro"><div><span class="eyebrow">THE PEOPLE BEHIND THE SHELVES</span><h1>Suppliers</h1><p>Supplier contacts and the products they provide.</p></div><span class="result-count" id="supplierCount"></span></div>
+          <div id="supplierList" class="people-grid"></div>
+        </section>
+
+        <section id="cart" class="store-section hidden">
+          <div class="page-intro"><div><span class="eyebrow">YOUR SHOPPING BAG</span><h1>My cart</h1><p>Review your items before placing an order.</p></div><button class="outline-button" onclick="showSection('products')">← Continue shopping</button></div>
+          <div class="cart-layout">
+            <div class="cart-main"><div id="cartItems"></div></div>
+            <aside class="cart-summary">
+              <span class="eyebrow">ORDER SUMMARY</span><h3>Cart total</h3>
+              <div class="summary-line"><span>Items</span><strong id="summaryItems">0</strong></div>
+              <div class="summary-line"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+              <div class="summary-line"><span>Delivery</span><strong class="free-label">FREE</strong></div>
+              <div class="summary-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+              <label class="customer-select-label" for="checkoutCustomer">Place order for</label>
+              <select id="checkoutCustomer" class="customer-select"><option value="">Select a customer</option></select>
+              <button id="checkoutButton" class="checkout-button" onclick="checkout()">Place order <span>→</span></button>
+              <p class="secure-note">✦ Your order will be saved to your MongoDB Orders collection.</p>
+              <p id="checkoutMessage" class="checkout-message"></p>
+            </aside>
+          </div>
+        </section>
+
+        <footer class="footer"><span>✳ <strong>freshmart</strong></span><span>Good food. Good mood. <b>© 2026 FreshMart</b></span></footer>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

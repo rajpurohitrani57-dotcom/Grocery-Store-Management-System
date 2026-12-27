@@ -1,0 +1,453 @@
+
+[
+  {
+    "orderId": "ORD001",
+    "customerId": "CUS001",
+    "customer": {
+      "name": "Rahul Sharma",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Amul Milk", "quantity": 2, "price": 30},
+      {"productName": "Bread", "quantity": 1, "price": 40}
+    ],
+    "totalAmount": 100,
+    "orderDate": "2026-11-20",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD002",
+    "customerId": "CUS002",
+    "customer": {
+      "name": "Priya Reddy",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Apple", "quantity": 2, "price": 120},
+      {"productName": "Banana", "quantity": 1, "price": 50}
+    ],
+    "totalAmount": 290,
+    "orderDate": "2026-11-21",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD003",
+    "customerId": "CUS003",
+    "customer": {
+      "name": "Arjun Kumar",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Rice", "quantity": 5, "price": 60},
+      {"productName": "Sugar", "quantity": 2, "price": 45}
+    ],
+    "totalAmount": 390,
+    "orderDate": "2026-11-21",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD004",
+    "customerId": "CUS004",
+    "customer": {
+      "name": "Sneha Patel",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Cheese", "quantity": 1, "price": 110},
+      {"productName": "Butter", "quantity": 2, "price": 55}
+    ],
+    "totalAmount": 220,
+    "orderDate": "2026-11-22",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD005",
+    "customerId": "CUS005",
+    "customer": {
+      "name": "Vikram Singh",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Detergent", "quantity": 1, "price": 150},
+      {"productName": "Dishwash", "quantity": 2, "price": 60}
+    ],
+    "totalAmount": 270,
+    "orderDate": "2026-11-22",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD006",
+    "customerId": "CUS006",
+    "customer": {
+      "name": "Ananya Rao",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Orange", "quantity": 3, "price": 80},
+      {"productName": "Milk", "quantity": 2, "price": 30}
+    ],
+    "totalAmount": 300,
+    "orderDate": "2026-11-23",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD007",
+    "customerId": "CUS007",
+    "customer": {
+      "name": "Karthik Nair",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Chips", "quantity": 3, "price": 20},
+      {"productName": "Biscuits", "quantity": 2, "price": 30}
+    ],
+    "totalAmount": 120,
+    "orderDate": "2026-11-23",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD008",
+    "customerId": "CUS008",
+    "customer": {
+      "name": "Meera Joshi",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Wheat Flour", "quantity": 2, "price": 50},
+      {"productName": "Dal", "quantity": 2, "price": 90}
+    ],
+    "totalAmount": 280,
+    "orderDate": "2026-11-24",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD009",
+    "customerId": "CUS009",
+    "customer": {
+      "name": "Rohan Das",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Juice", "quantity": 2, "price": 45},
+      {"productName": "Coffee", "quantity": 1, "price": 120}
+    ],
+    "totalAmount": 210,
+    "orderDate": "2026-11-24",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD010",
+    "customerId": "CUS010",
+    "customer": {
+      "name": "Divya Menon",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Tomato", "quantity": 2, "price": 40},
+      {"productName": "Potato", "quantity": 3, "price": 30}
+    ],
+    "totalAmount": 170,
+    "orderDate": "2026-11-25",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD011",
+    "customerId": "CUS011",
+    "customer": {
+      "name": "Aarav Gupta",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Soap", "quantity": 2, "price": 45},
+      {"productName": "Shampoo", "quantity": 1, "price": 180}
+    ],
+    "totalAmount": 270,
+    "orderDate": "2026-11-25",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD012",
+    "customerId": "CUS012",
+    "customer": {
+      "name": "Pooja Verma",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Rice", "quantity": 2, "price": 60},
+      {"productName": "Cooking Oil", "quantity": 1, "price": 150}
+    ],
+    "totalAmount": 270,
+    "orderDate": "2026-11-26",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD013",
+    "customerId": "CUS013",
+    "customer": {
+      "name": "Nikhil Shetty",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Butter", "quantity": 1, "price": 55},
+      {"productName": "Chips", "quantity": 4, "price": 20}
+    ],
+    "totalAmount": 135,
+    "orderDate": "2026-11-26",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD014",
+    "customerId": "CUS014",
+    "customer": {
+      "name": "Ishita Bose",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Grapes", "quantity": 2, "price": 90},
+      {"productName": "Orange", "quantity": 1, "price": 80}
+    ],
+    "totalAmount": 260,
+    "orderDate": "2026-11-27",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD015",
+    "customerId": "CUS015",
+    "customer": {
+      "name": "Sanjay Rao",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Onion", "quantity": 3, "price": 35},
+      {"productName": "Rice", "quantity": 2, "price": 60}
+    ],
+    "totalAmount": 225,
+    "orderDate": "2026-11-27",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD016",
+    "customerId": "CUS016",
+    "customer": {
+      "name": "Kavya Iyer",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Toothpaste", "quantity": 2, "price": 95},
+      {"productName": "Milk", "quantity": 1, "price": 30}
+    ],
+    "totalAmount": 220,
+    "orderDate": "2026-11-28",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD017",
+    "customerId": "CUS017",
+    "customer": {
+      "name": "Manoj Yadav",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Floor Cleaner", "quantity": 1, "price": 130},
+      {"productName": "Detergent", "quantity": 1, "price": 150}
+    ],
+    "totalAmount": 280,
+    "orderDate": "2026-11-28",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD018",
+    "customerId": "CUS018",
+    "customer": {
+      "name": "Riya Kapoor",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Biscuits", "quantity": 3, "price": 30},
+      {"productName": "Apple", "quantity": 1, "price": 120}
+    ],
+    "totalAmount": 210,
+    "orderDate": "2026-11-29",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD019",
+    "customerId": "CUS019",
+    "customer": {
+      "name": "Aditya Mishra",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Tea", "quantity": 1, "price": 140},
+      {"productName": "Juice", "quantity": 2, "price": 45}
+    ],
+    "totalAmount": 230,
+    "orderDate": "2026-11-29",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD020",
+    "customerId": "CUS020",
+    "customer": {
+      "name": "Neha Kulkarni",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Carrot", "quantity": 2, "price": 40},
+      {"productName": "Curd", "quantity": 1, "price": 35}
+    ],
+    "totalAmount": 115,
+    "orderDate": "2026-11-30",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD021",
+    "customerId": "CUS001",
+    "customer": {
+      "name": "Rahul Sharma",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Coffee", "quantity": 1, "price": 120},
+      {"productName": "Sugar", "quantity": 2, "price": 45}
+    ],
+    "totalAmount": 210,
+    "orderDate": "2026-12-01",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD022",
+    "customerId": "CUS003",
+    "customer": {
+      "name": "Arjun Kumar",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Potato", "quantity": 3, "price": 30},
+      {"productName": "Tomato", "quantity": 2, "price": 40}
+    ],
+    "totalAmount": 170,
+    "orderDate": "2026-12-02",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD023",
+    "customerId": "CUS005",
+    "customer": {
+      "name": "Vikram Singh",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Shampoo", "quantity": 1, "price": 180},
+      {"productName": "Soap", "quantity": 2, "price": 45}
+    ],
+    "totalAmount": 270,
+    "orderDate": "2026-12-03",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD024",
+    "customerId": "CUS007",
+    "customer": {
+      "name": "Karthik Nair",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Chips", "quantity": 5, "price": 20},
+      {"productName": "Juice", "quantity": 2, "price": 45}
+    ],
+    "totalAmount": 190,
+    "orderDate": "2026-12-04",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD025",
+    "customerId": "CUS009",
+    "customer": {
+      "name": "Rohan Das",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Milk", "quantity": 2, "price": 30},
+      {"productName": "Bread", "quantity": 2, "price": 40}
+    ],
+    "totalAmount": 140,
+    "orderDate": "2026-12-05",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD026",
+    "customerId": "CUS011",
+    "customer": {
+      "name": "Aarav Gupta",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Dishwash", "quantity": 2, "price": 60},
+      {"productName": "Detergent", "quantity": 1, "price": 150}
+    ],
+    "totalAmount": 270,
+    "orderDate": "2026-12-06",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD027",
+    "customerId": "CUS013",
+    "customer": {
+      "name": "Nikhil Shetty",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Cheese", "quantity": 1, "price": 110},
+      {"productName": "Curd", "quantity": 2, "price": 35}
+    ],
+    "totalAmount": 180,
+    "orderDate": "2026-12-07",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD028",
+    "customerId": "CUS015",
+    "customer": {
+      "name": "Sanjay Rao",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Wheat Flour", "quantity": 2, "price": 50},
+      {"productName": "Dal", "quantity": 1, "price": 90}
+    ],
+    "totalAmount": 190,
+    "orderDate": "2026-12-08",
+    "paymentStatus": "Pending"
+  },
+  {
+    "orderId": "ORD029",
+    "customerId": "CUS018",
+    "customer": {
+      "name": "Riya Kapoor",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Banana", "quantity": 2, "price": 50},
+      {"productName": "Grapes", "quantity": 1, "price": 90}
+    ],
+    "totalAmount": 190,
+    "orderDate": "2026-12-09",
+    "paymentStatus": "Paid"
+  },
+  {
+    "orderId": "ORD030",
+    "customerId": "CUS020",
+    "customer": {
+      "name": "Neha Kulkarni",
+      "city": "Bangalore"
+    },
+    "products": [
+      {"productName": "Apple", "quantity": 2, "price": 120},
+      {"productName": "Milk", "quantity": 2, "price": 30}
+    ],
+    "totalAmount": 300,
+    "orderDate": "2026-12-10",
+    "paymentStatus": "Paid"
+  }
+]

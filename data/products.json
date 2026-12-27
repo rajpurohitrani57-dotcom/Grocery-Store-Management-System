@@ -1,0 +1,866 @@
+
+[
+  {
+    "name": "Amul Taaza Milk",
+    "brand": "Amul",
+    "category": "Dairy",
+    "price": 30,
+    "stock": 120,
+    "unit": "litre",
+    "sku": "DAI001",
+    "manufacturingDate": "2026-12-05",
+    "expiryDate": "2026-12-15",
+    "supplier": {
+      "name": "Amul Distributors",
+      "location": "Bangalore",
+      "contact": "9876543210"
+    },
+    "tags": ["milk", "dairy", "fresh"],
+    "nutrition": {
+      "calories": 60,
+      "protein": "3g",
+      "fat": "3g"
+    },
+    "reviews": [
+      {"customer": "Rahul", "rating": 5, "comment": "Fresh and good quality"},
+      {"customer": "Sneha", "rating": 4, "comment": "Good product"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Amul Butter",
+    "brand": "Amul",
+    "category": "Dairy",
+    "price": 58,
+    "stock": 75,
+    "unit": "packet",
+    "sku": "DAI002",
+    "manufacturingDate": "2026-10-20",
+    "expiryDate": "2027-01-20",
+    "supplier": {"name": "Amul Distributors", "location": "Bangalore", "contact": "9876543210"},
+    "tags": ["butter", "dairy", "spread"],
+    "nutrition": {"calories": 720, "protein": "0.5g", "fat": "80g"},
+    "reviews": [
+      {"customer": "Priya", "rating": 5, "comment": "Excellent taste"},
+      {"customer": "Arjun", "rating": 3, "comment": "A little expensive"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Mother Dairy Curd",
+    "brand": "Mother Dairy",
+    "category": "Dairy",
+    "price": 45,
+    "stock": 60,
+    "unit": "packet",
+    "sku": "DAI003",
+    "manufacturingDate": "2026-12-07",
+    "expiryDate": "2026-12-18",
+    "supplier": {"name": "Mother Dairy Supply", "location": "Bangalore", "contact": "9876501234"},
+    "tags": ["curd", "dairy", "probiotic"],
+    "nutrition": {"calories": 98, "protein": "3.5g", "fat": "4g"},
+    "reviews": [
+      {"customer": "Kavya", "rating": 4, "comment": "Fresh and creamy"},
+      {"customer": "Vikram", "rating": 2, "comment": "Slightly sour"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Britannia Cheese Slices",
+    "brand": "Britannia",
+    "category": "Dairy",
+    "price": 120,
+    "stock": 40,
+    "unit": "packet",
+    "sku": "DAI004",
+    "manufacturingDate": "2026-11-01",
+    "expiryDate": "2027-02-01",
+    "supplier": {"name": "Britannia Wholesale", "location": "Bangalore", "contact": "9812345670"},
+    "tags": ["cheese", "dairy", "slices"],
+    "nutrition": {"calories": 320, "protein": "20g", "fat": "25g"},
+    "reviews": [
+      {"customer": "Rohan", "rating": 5, "comment": "Very tasty"},
+      {"customer": "Meera", "rating": 3, "comment": "Could be less salty"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Nandini Paneer",
+    "brand": "Nandini",
+    "category": "Dairy",
+    "price": 95,
+    "stock": 25,
+    "unit": "packet",
+    "sku": "DAI005",
+    "manufacturingDate": "2026-12-08",
+    "expiryDate": "2026-12-20",
+    "supplier": {"name": "Nandini Dairy", "location": "Bangalore", "contact": "9988776655"},
+    "tags": ["paneer", "protein", "dairy"],
+    "nutrition": {"calories": 265, "protein": "18g", "fat": "20g"},
+    "reviews": [
+      {"customer": "Ananya", "rating": 5, "comment": "Soft and fresh"},
+      {"customer": "Kiran", "rating": 4, "comment": "Good quality"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Aashirvaad Whole Wheat Atta",
+    "brand": "Aashirvaad",
+    "category": "Staples",
+    "price": 245,
+    "stock": 55,
+    "unit": "5kg bag",
+    "sku": "STA001",
+    "manufacturingDate": "2026-09-10",
+    "expiryDate": "2027-03-10",
+    "supplier": {"name": "ITC Grocery Supply", "location": "Bangalore", "contact": "9876123450"},
+    "tags": ["atta", "wheat", "flour"],
+    "nutrition": {"calories": 340, "protein": "12g", "fat": "2g"},
+    "reviews": [
+      {"customer": "Deepak", "rating": 5, "comment": "Soft rotis"},
+      {"customer": "Pooja", "rating": 4, "comment": "Good quality flour"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "India Gate Basmati Rice",
+    "brand": "India Gate",
+    "category": "Staples",
+    "price": 180,
+    "stock": 45,
+    "unit": "kg",
+    "sku": "STA002",
+    "manufacturingDate": "2026-08-15",
+    "expiryDate": "2027-08-15",
+    "supplier": {"name": "KR Rice Traders", "location": "Bangalore", "contact": "9845012345"},
+    "tags": ["rice", "basmati", "grains"],
+    "nutrition": {"calories": 350, "protein": "7g", "fat": "0.6g"},
+    "reviews": [
+      {"customer": "Nisha", "rating": 5, "comment": "Long grains and great aroma"},
+      {"customer": "Manoj", "rating": 3, "comment": "Average quality"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Tata Salt",
+    "brand": "Tata",
+    "category": "Staples",
+    "price": 28,
+    "stock": 200,
+    "unit": "kg",
+    "sku": "STA003",
+    "manufacturingDate": "2026-10-01",
+    "expiryDate": "2028-10-01",
+    "supplier": {"name": "Tata Consumer Distributor", "location": "Bangalore", "contact": "9876509876"},
+    "tags": ["salt", "cooking", "essential"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Amit", "rating": 5, "comment": "Reliable everyday product"},
+      {"customer": "Sonal", "rating": 4, "comment": "Good packaging"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Fortune Sunflower Oil",
+    "brand": "Fortune",
+    "category": "Staples",
+    "price": 145,
+    "stock": 65,
+    "unit": "litre",
+    "sku": "STA004",
+    "manufacturingDate": "2026-10-15",
+    "expiryDate": "2027-10-15",
+    "supplier": {"name": "AWL Distribution", "location": "Bangalore", "contact": "9876543211"},
+    "tags": ["oil", "cooking", "sunflower"],
+    "nutrition": {"calories": 884, "protein": "0g", "fat": "100g"},
+    "reviews": [
+      {"customer": "Ravi", "rating": 4, "comment": "Good for everyday cooking"},
+      {"customer": "Divya", "rating": 2, "comment": "Price has increased"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Tata Sampann Toor Dal",
+    "brand": "Tata Sampann",
+    "category": "Staples",
+    "price": 155,
+    "stock": 35,
+    "unit": "kg",
+    "sku": "STA005",
+    "manufacturingDate": "2026-09-20",
+    "expiryDate": "2027-09-20",
+    "supplier": {"name": "Tata Consumer Distributor", "location": "Bangalore", "contact": "9876509876"},
+    "tags": ["dal", "pulses", "protein"],
+    "nutrition": {"calories": 343, "protein": "22g", "fat": "1.5g"},
+    "reviews": [
+      {"customer": "Harish", "rating": 5, "comment": "Clean and good quality"},
+      {"customer": "Neha", "rating": 3, "comment": "Some grains were broken"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Maggi 2-Minute Noodles",
+    "brand": "Maggi",
+    "category": "Snacks",
+    "price": 14,
+    "stock": 180,
+    "unit": "packet",
+    "sku": "SNA001",
+    "manufacturingDate": "2026-10-10",
+    "expiryDate": "2027-04-10",
+    "supplier": {"name": "Nestle Distributor", "location": "Bangalore", "contact": "9811122233"},
+    "tags": ["noodles", "instant", "snacks"],
+    "nutrition": {"calories": 350, "protein": "8g", "fat": "14g"},
+    "reviews": [
+      {"customer": "Aarav", "rating": 5, "comment": "Quick and tasty"},
+      {"customer": "Isha", "rating": 2, "comment": "Too much sodium"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Kurkure Masala Munch",
+    "brand": "Kurkure",
+    "category": "Snacks",
+    "price": 20,
+    "stock": 95,
+    "unit": "packet",
+    "sku": "SNA002",
+    "manufacturingDate": "2026-11-05",
+    "expiryDate": "2027-05-05",
+    "supplier": {"name": "PepsiCo Distributor", "location": "Bangalore", "contact": "9812340000"},
+    "tags": ["chips", "snacks", "masala"],
+    "nutrition": {"calories": 540, "protein": "6g", "fat": "32g"},
+    "reviews": [
+      {"customer": "Varun", "rating": 4, "comment": "Crunchy and spicy"},
+      {"customer": "Tanya", "rating": 3, "comment": "A bit too spicy"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Parle-G Biscuits",
+    "brand": "Parle",
+    "category": "Snacks",
+    "price": 10,
+    "stock": 250,
+    "unit": "packet",
+    "sku": "SNA003",
+    "manufacturingDate": "2026-11-01",
+    "expiryDate": "2027-05-01",
+    "supplier": {"name": "Parle Wholesale", "location": "Bangalore", "contact": "9876001122"},
+    "tags": ["biscuits", "snacks", "tea-time"],
+    "nutrition": {"calories": 450, "protein": "7g", "fat": "14g"},
+    "reviews": [
+      {"customer": "Sanjay", "rating": 5, "comment": "Classic biscuit"},
+      {"customer": "Ritu", "rating": 4, "comment": "Affordable and tasty"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Haldiram Aloo Bhujia",
+    "brand": "Haldiram",
+    "category": "Snacks",
+    "price": 65,
+    "stock": 42,
+    "unit": "packet",
+    "sku": "SNA004",
+    "manufacturingDate": "2026-10-20",
+    "expiryDate": "2027-04-20",
+    "supplier": {"name": "Haldiram Distributors", "location": "Bangalore", "contact": "9812345566"},
+    "tags": ["namkeen", "snacks", "bhujia"],
+    "nutrition": {"calories": 560, "protein": "10g", "fat": "36g"},
+    "reviews": [
+      {"customer": "Asha", "rating": 5, "comment": "Very crispy"},
+      {"customer": "Nitin", "rating": 2, "comment": "Package was crushed"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "category": "Snacks",
+    "price": 40,
+    "stock": 85,
+    "unit": "bar",
+    "sku": "SNA005",
+    "manufacturingDate": "2026-10-01",
+    "expiryDate": "2027-06-01",
+    "supplier": {"name": "Mondelez Distributor", "location": "Bangalore", "contact": "9876554321"},
+    "tags": ["chocolate", "sweet", "snacks"],
+    "nutrition": {"calories": 535, "protein": "7g", "fat": "30g"},
+    "reviews": [
+      {"customer": "Simran", "rating": 5, "comment": "Delicious chocolate"},
+      {"customer": "Karthik", "rating": 3, "comment": "A little too sweet"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Red Onion",
+    "brand": "Local Farm",
+    "category": "Vegetables",
+    "price": 40,
+    "stock": 80,
+    "unit": "kg",
+    "sku": "VEG001",
+    "manufacturingDate": "2026-12-09",
+    "expiryDate": "2026-12-19",
+    "supplier": {"name": "KR Fresh Farms", "location": "Bangalore", "contact": "9845001234"},
+    "tags": ["onion", "vegetable", "fresh"],
+    "nutrition": {"calories": 40, "protein": "1.1g", "fat": "0.1g"},
+    "reviews": [
+      {"customer": "Girish", "rating": 4, "comment": "Fresh onions"},
+      {"customer": "Maya", "rating": 2, "comment": "Some were soft"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Tomato",
+    "brand": "Local Farm",
+    "category": "Vegetables",
+    "price": 35,
+    "stock": 90,
+    "unit": "kg",
+    "sku": "VEG002",
+    "manufacturingDate": "2026-12-10",
+    "expiryDate": "2026-12-16",
+    "supplier": {"name": "KR Fresh Farms", "location": "Bangalore", "contact": "9845001234"},
+    "tags": ["tomato", "vegetable", "fresh"],
+    "nutrition": {"calories": 18, "protein": "0.9g", "fat": "0.2g"},
+    "reviews": [
+      {"customer": "Pallavi", "rating": 5, "comment": "Fresh and ripe"},
+      {"customer": "Suresh", "rating": 3, "comment": "A few were overripe"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Potato",
+    "brand": "Local Farm",
+    "category": "Vegetables",
+    "price": 30,
+    "stock": 150,
+    "unit": "kg",
+    "sku": "VEG003",
+    "manufacturingDate": "2026-12-08",
+    "expiryDate": "2027-01-08",
+    "supplier": {"name": "Green Basket Farms", "location": "Bangalore", "contact": "9876120099"},
+    "tags": ["potato", "vegetable", "fresh"],
+    "nutrition": {"calories": 77, "protein": "2g", "fat": "0.1g"},
+    "reviews": [
+      {"customer": "Ramesh", "rating": 4, "comment": "Good for cooking"},
+      {"customer": "Anu", "rating": 5, "comment": "Good quality"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Carrot",
+    "brand": "Local Farm",
+    "category": "Vegetables",
+    "price": 50,
+    "stock": 45,
+    "unit": "kg",
+    "sku": "VEG004",
+    "manufacturingDate": "2026-12-09",
+    "expiryDate": "2026-12-23",
+    "supplier": {"name": "Green Basket Farms", "location": "Bangalore", "contact": "9876120099"},
+    "tags": ["carrot", "vegetable", "fresh"],
+    "nutrition": {"calories": 41, "protein": "0.9g", "fat": "0.2g"},
+    "reviews": [
+      {"customer": "Lavanya", "rating": 5, "comment": "Sweet and crunchy"},
+      {"customer": "Ajay", "rating": 3, "comment": "Average freshness"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Spinach",
+    "brand": "Local Farm",
+    "category": "Vegetables",
+    "price": 25,
+    "stock": 30,
+    "unit": "bunch",
+    "sku": "VEG005",
+    "manufacturingDate": "2026-12-11",
+    "expiryDate": "2026-12-14",
+    "supplier": {"name": "KR Fresh Farms", "location": "Bangalore", "contact": "9845001234"},
+    "tags": ["spinach", "leafy", "vegetable"],
+    "nutrition": {"calories": 23, "protein": "2.9g", "fat": "0.4g"},
+    "reviews": [
+      {"customer": "Nandita", "rating": 5, "comment": "Fresh green leaves"},
+      {"customer": "Rohit", "rating": 2, "comment": "Did not stay fresh long"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Banana",
+    "brand": "Local Farm",
+    "category": "Fruits",
+    "price": 50,
+    "stock": 100,
+    "unit": "dozen",
+    "sku": "FRU001",
+    "manufacturingDate": "2026-12-10",
+    "expiryDate": "2026-12-17",
+    "supplier": {"name": "Fresh Fruit Traders", "location": "Bangalore", "contact": "9845011122"},
+    "tags": ["banana", "fruit", "fresh"],
+    "nutrition": {"calories": 89, "protein": "1.1g", "fat": "0.3g"},
+    "reviews": [
+      {"customer": "Megha", "rating": 5, "comment": "Sweet bananas"},
+      {"customer": "Siddharth", "rating": 4, "comment": "Good value"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Apple",
+    "brand": "Kashmir Fresh",
+    "category": "Fruits",
+    "price": 160,
+    "stock": 35,
+    "unit": "kg",
+    "sku": "FRU002",
+    "manufacturingDate": "2026-12-01",
+    "expiryDate": "2026-12-25",
+    "supplier": {"name": "Fresh Fruit Traders", "location": "Bangalore", "contact": "9845011122"},
+    "tags": ["apple", "fruit", "fresh"],
+    "nutrition": {"calories": 52, "protein": "0.3g", "fat": "0.2g"},
+    "reviews": [
+      {"customer": "Sana", "rating": 5, "comment": "Crisp and juicy"},
+      {"customer": "Akash", "rating": 2, "comment": "Some apples had marks"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Orange",
+    "brand": "Nagpur Fresh",
+    "category": "Fruits",
+    "price": 80,
+    "stock": 50,
+    "unit": "kg",
+    "sku": "FRU003",
+    "manufacturingDate": "2026-12-02",
+    "expiryDate": "2026-12-20",
+    "supplier": {"name": "Fresh Fruit Traders", "location": "Bangalore", "contact": "9845011122"},
+    "tags": ["orange", "fruit", "vitamin-c"],
+    "nutrition": {"calories": 47, "protein": "0.9g", "fat": "0.1g"},
+    "reviews": [
+      {"customer": "Riya", "rating": 4, "comment": "Juicy oranges"},
+      {"customer": "Nikhil", "rating": 3, "comment": "Some were sour"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Grapes",
+    "brand": "Local Farm",
+    "category": "Fruits",
+    "price": 90,
+    "stock": 28,
+    "unit": "kg",
+    "sku": "FRU004",
+    "manufacturingDate": "2026-12-08",
+    "expiryDate": "2026-12-16",
+    "supplier": {"name": "Fresh Fruit Traders", "location": "Bangalore", "contact": "9845011122"},
+    "tags": ["grapes", "fruit", "fresh"],
+    "nutrition": {"calories": 69, "protein": "0.7g", "fat": "0.2g"},
+    "reviews": [
+      {"customer": "Ishita", "rating": 5, "comment": "Very sweet"},
+      {"customer": "Vivek", "rating": 2, "comment": "A few grapes were spoiled"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Watermelon",
+    "brand": "Local Farm",
+    "category": "Fruits",
+    "price": 35,
+    "stock": 20,
+    "unit": "kg",
+    "sku": "FRU005",
+    "manufacturingDate": "2026-12-10",
+    "expiryDate": "2026-12-15",
+    "supplier": {"name": "Fresh Fruit Traders", "location": "Bangalore", "contact": "9845011122"},
+    "tags": ["watermelon", "fruit", "fresh"],
+    "nutrition": {"calories": 30, "protein": "0.6g", "fat": "0.2g"},
+    "reviews": [
+      {"customer": "Tanvi", "rating": 4, "comment": "Refreshing"},
+      {"customer": "Pranav", "rating": 3, "comment": "Not very sweet"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Coca-Cola",
+    "brand": "Coca-Cola",
+    "category": "Beverages",
+    "price": 40,
+    "stock": 90,
+    "unit": "bottle",
+    "sku": "BEV001",
+    "manufacturingDate": "2026-10-01",
+    "expiryDate": "2027-06-01",
+    "supplier": {"name": "Coca-Cola Distributor", "location": "Bangalore", "contact": "9811112222"},
+    "tags": ["cold-drink", "beverage", "soft-drink"],
+    "nutrition": {"calories": 42, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Kunal", "rating": 5, "comment": "Good taste"},
+      {"customer": "Mitali", "rating": 2, "comment": "Too sugary"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Real Mixed Fruit Juice",
+    "brand": "Real",
+    "category": "Beverages",
+    "price": 110,
+    "stock": 32,
+    "unit": "litre",
+    "sku": "BEV002",
+    "manufacturingDate": "2026-11-01",
+    "expiryDate": "2027-05-01",
+    "supplier": {"name": "Dabur Distributor", "location": "Bangalore", "contact": "9876541111"},
+    "tags": ["juice", "fruit", "beverage"],
+    "nutrition": {"calories": 55, "protein": "0.2g", "fat": "0.1g"},
+    "reviews": [
+      {"customer": "Sakshi", "rating": 4, "comment": "Convenient juice"},
+      {"customer": "Yash", "rating": 3, "comment": "Tastes a little artificial"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Bisleri Mineral Water",
+    "brand": "Bisleri",
+    "category": "Beverages",
+    "price": 20,
+    "stock": 200,
+    "unit": "bottle",
+    "sku": "BEV003",
+    "manufacturingDate": "2026-11-20",
+    "expiryDate": "2027-11-20",
+    "supplier": {"name": "Bisleri Distributor", "location": "Bangalore", "contact": "9812345678"},
+    "tags": ["water", "beverage", "mineral-water"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Mohit", "rating": 5, "comment": "Good packaging"},
+      {"customer": "Aditi", "rating": 4, "comment": "Convenient bottle"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Bru Instant Coffee",
+    "brand": "Bru",
+    "category": "Beverages",
+    "price": 125,
+    "stock": 38,
+    "unit": "jar",
+    "sku": "BEV004",
+    "manufacturingDate": "2026-09-01",
+    "expiryDate": "2027-09-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["coffee", "beverage", "instant"],
+    "nutrition": {"calories": 350, "protein": "12g", "fat": "0.5g"},
+    "reviews": [
+      {"customer": "Dev", "rating": 5, "comment": "Strong coffee aroma"},
+      {"customer": "Priti", "rating": 3, "comment": "Taste could be better"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Tata Tea Gold",
+    "brand": "Tata Tea",
+    "category": "Beverages",
+    "price": 145,
+    "stock": 48,
+    "unit": "packet",
+    "sku": "BEV005",
+    "manufacturingDate": "2026-09-15",
+    "expiryDate": "2027-09-15",
+    "supplier": {"name": "Tata Consumer Distributor", "location": "Bangalore", "contact": "9876509876"},
+    "tags": ["tea", "beverage", "tea-leaves"],
+    "nutrition": {"calories": 1, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Swati", "rating": 5, "comment": "Rich tea flavour"},
+      {"customer": "Gautam", "rating": 2, "comment": "Not strong enough"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Dove Bathing Soap",
+    "brand": "Dove",
+    "category": "Personal Care",
+    "price": 55,
+    "stock": 70,
+    "unit": "piece",
+    "sku": "PER001",
+    "manufacturingDate": "2026-08-01",
+    "expiryDate": "2028-08-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["soap", "personal-care", "bath"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Shreya", "rating": 5, "comment": "Gentle on skin"},
+      {"customer": "Abhishek", "rating": 3, "comment": "Smaller than expected"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Colgate Strong Teeth",
+    "brand": "Colgate",
+    "category": "Personal Care",
+    "price": 95,
+    "stock": 55,
+    "unit": "tube",
+    "sku": "PER002",
+    "manufacturingDate": "2026-07-01",
+    "expiryDate": "2028-07-01",
+    "supplier": {"name": "Colgate Distributor", "location": "Bangalore", "contact": "9845017788"},
+    "tags": ["toothpaste", "oral-care", "hygiene"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Ritu", "rating": 5, "comment": "Trusted toothpaste"},
+      {"customer": "Sameer", "rating": 4, "comment": "Good value"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Head & Shoulders Shampoo",
+    "brand": "Head & Shoulders",
+    "category": "Personal Care",
+    "price": 180,
+    "stock": 28,
+    "unit": "bottle",
+    "sku": "PER003",
+    "manufacturingDate": "2026-06-01",
+    "expiryDate": "2028-06-01",
+    "supplier": {"name": "P&G Distributor", "location": "Bangalore", "contact": "9845013344"},
+    "tags": ["shampoo", "hair-care", "hygiene"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Anjali", "rating": 4, "comment": "Works well"},
+      {"customer": "Tarun", "rating": 2, "comment": "Did not suit my hair"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Nivea Body Lotion",
+    "brand": "Nivea",
+    "category": "Personal Care",
+    "price": 210,
+    "stock": 20,
+    "unit": "bottle",
+    "sku": "PER004",
+    "manufacturingDate": "2026-05-01",
+    "expiryDate": "2028-05-01",
+    "supplier": {"name": "Nivea Distributor", "location": "Bangalore", "contact": "9876504455"},
+    "tags": ["lotion", "skin-care", "moisturizer"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Ira", "rating": 5, "comment": "Moisturizes well"},
+      {"customer": "Rakesh", "rating": 3, "comment": "Fragrance is strong"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Dettol Handwash",
+    "brand": "Dettol",
+    "category": "Personal Care",
+    "price": 85,
+    "stock": 44,
+    "unit": "bottle",
+    "sku": "PER005",
+    "manufacturingDate": "2026-08-01",
+    "expiryDate": "2028-08-01",
+    "supplier": {"name": "Reckitt Distributor", "location": "Bangalore", "contact": "9876503344"},
+    "tags": ["handwash", "hygiene", "cleaning"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Mohan", "rating": 4, "comment": "Good fragrance"},
+      {"customer": "Rhea", "rating": 2, "comment": "Pump stopped working"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Vim Dishwash Liquid",
+    "brand": "Vim",
+    "category": "Household",
+    "price": 110,
+    "stock": 45,
+    "unit": "bottle",
+    "sku": "HOU001",
+    "manufacturingDate": "2026-08-01",
+    "expiryDate": "2028-08-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["dishwash", "cleaning", "household"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Naveen", "rating": 5, "comment": "Removes grease easily"},
+      {"customer": "Geeta", "rating": 3, "comment": "Needs more quantity"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Surf Excel Detergent",
+    "brand": "Surf Excel",
+    "category": "Household",
+    "price": 220,
+    "stock": 33,
+    "unit": "kg",
+    "sku": "HOU002",
+    "manufacturingDate": "2026-07-01",
+    "expiryDate": "2028-07-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["detergent", "laundry", "cleaning"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Pavan", "rating": 5, "comment": "Cleans effectively"},
+      {"customer": "Monika", "rating": 3, "comment": "Quite expensive"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Lizol Floor Cleaner",
+    "brand": "Lizol",
+    "category": "Household",
+    "price": 160,
+    "stock": 27,
+    "unit": "litre",
+    "sku": "HOU003",
+    "manufacturingDate": "2026-07-01",
+    "expiryDate": "2028-07-01",
+    "supplier": {"name": "Reckitt Distributor", "location": "Bangalore", "contact": "9876503344"},
+    "tags": ["floor-cleaner", "cleaning", "household"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Suman", "rating": 4, "comment": "Fresh fragrance"},
+      {"customer": "Rahul", "rating": 2, "comment": "Bottle leaked"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Harpic Toilet Cleaner",
+    "brand": "Harpic",
+    "category": "Household",
+    "price": 105,
+    "stock": 50,
+    "unit": "bottle",
+    "sku": "HOU004",
+    "manufacturingDate": "2026-08-01",
+    "expiryDate": "2028-08-01",
+    "supplier": {"name": "Reckitt Distributor", "location": "Bangalore", "contact": "9876503344"},
+    "tags": ["toilet-cleaner", "cleaning", "household"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Kavitha", "rating": 5, "comment": "Effective cleaning"},
+      {"customer": "Nikhil", "rating": 4, "comment": "Good product"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Good Knight Mosquito Repellent",
+    "brand": "Good Knight",
+    "category": "Household",
+    "price": 95,
+    "stock": 18,
+    "unit": "pack",
+    "sku": "HOU005",
+    "manufacturingDate": "2026-09-01",
+    "expiryDate": "2028-09-01",
+    "supplier": {"name": "Godrej Distributor", "location": "Bangalore", "contact": "9845016677"},
+    "tags": ["mosquito", "repellent", "household"],
+    "nutrition": {"calories": 0, "protein": "0g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Arun", "rating": 4, "comment": "Works well"},
+      {"customer": "Divya", "rating": 2, "comment": "Not effective in large rooms"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Kissan Mixed Fruit Jam",
+    "brand": "Kissan",
+    "category": "Packaged Food",
+    "price": 115,
+    "stock": 36,
+    "unit": "jar",
+    "sku": "PAC001",
+    "manufacturingDate": "2026-09-01",
+    "expiryDate": "2027-09-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["jam", "breakfast", "spread"],
+    "nutrition": {"calories": 260, "protein": "0.5g", "fat": "0.1g"},
+    "reviews": [
+      {"customer": "Sia", "rating": 5, "comment": "Kids love it"},
+      {"customer": "Manish", "rating": 3, "comment": "Very sweet"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Kelloggs Corn Flakes",
+    "brand": "Kelloggs",
+    "category": "Packaged Food",
+    "price": 195,
+    "stock": 22,
+    "unit": "box",
+    "sku": "PAC002",
+    "manufacturingDate": "2026-08-01",
+    "expiryDate": "2027-08-01",
+    "supplier": {"name": "Kelloggs Distributor", "location": "Bangalore", "contact": "9876123344"},
+    "tags": ["cereal", "breakfast", "corn-flakes"],
+    "nutrition": {"calories": 357, "protein": "7g", "fat": "0.4g"},
+    "reviews": [
+      {"customer": "Vani", "rating": 4, "comment": "Good breakfast option"},
+      {"customer": "Keshav", "rating": 2, "comment": "Box arrived damaged"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "MTR Ready Mix Dosa",
+    "brand": "MTR",
+    "category": "Packaged Food",
+    "price": 110,
+    "stock": 40,
+    "unit": "packet",
+    "sku": "PAC003",
+    "manufacturingDate": "2026-09-01",
+    "expiryDate": "2027-03-01",
+    "supplier": {"name": "MTR Foods Distributor", "location": "Bangalore", "contact": "9876542233"},
+    "tags": ["dosa", "ready-mix", "breakfast"],
+    "nutrition": {"calories": 340, "protein": "8g", "fat": "3g"},
+    "reviews": [
+      {"customer": "Rashmi", "rating": 5, "comment": "Easy to prepare"},
+      {"customer": "Lokesh", "rating": 3, "comment": "Taste differs from homemade"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Sunfeast Yippee Noodles",
+    "brand": "Sunfeast",
+    "category": "Packaged Food",
+    "price": 15,
+    "stock": 110,
+    "unit": "packet",
+    "sku": "PAC004",
+    "manufacturingDate": "2026-10-10",
+    "expiryDate": "2027-04-10",
+    "supplier": {"name": "ITC Grocery Supply", "location": "Bangalore", "contact": "9876123450"},
+    "tags": ["noodles", "instant-food", "snacks"],
+    "nutrition": {"calories": 360, "protein": "7g", "fat": "13g"},
+    "reviews": [
+      {"customer": "Aditya", "rating": 4, "comment": "Tasty noodles"},
+      {"customer": "Mona", "rating": 2, "comment": "Not enough seasoning"}
+    ],
+    "isAvailable": true
+  },
+  {
+    "name": "Kissan Tomato Ketchup",
+    "brand": "Kissan",
+    "category": "Packaged Food",
+    "price": 95,
+    "stock": 47,
+    "unit": "bottle",
+    "sku": "PAC005",
+    "manufacturingDate": "2026-09-01",
+    "expiryDate": "2027-09-01",
+    "supplier": {"name": "HUL Distributor", "location": "Bangalore", "contact": "9876009876"},
+    "tags": ["ketchup", "tomato", "sauce"],
+    "nutrition": {"calories": 110, "protein": "1g", "fat": "0g"},
+    "reviews": [
+      {"customer": "Aman", "rating": 5, "comment": "Good with snacks"},
+      {"customer": "Ritu", "rating": 3, "comment": "Too sweet for my taste"}
+    ],
+    "isAvailable": true
+  }
+]

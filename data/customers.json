@@ -1,0 +1,243 @@
+
+[
+  {
+    "customerId": "CUS001",
+    "name": "Rahul Sharma",
+    "phone": "9876543210",
+    "email": "rahul@gmail.com",
+    "address": {
+      "area": "Indiranagar",
+      "city": "Bangalore",
+      "pincode": "560038"
+    },
+    "preferredCategories": ["Dairy", "Fruits", "Snacks"]
+  },
+  {
+    "customerId": "CUS002",
+    "name": "Priya Reddy",
+    "phone": "9876543211",
+    "email": "priya@gmail.com",
+    "address": {
+      "area": "Whitefield",
+      "city": "Bangalore",
+      "pincode": "560066"
+    },
+    "preferredCategories": ["Vegetables", "Beverages"]
+  },
+  {
+    "customerId": "CUS003",
+    "name": "Arjun Kumar",
+    "phone": "9876543212",
+    "email": "arjun@gmail.com",
+    "address": {
+      "area": "BTM Layout",
+      "city": "Bangalore",
+      "pincode": "560076"
+    },
+    "preferredCategories": ["Staples", "Dairy"]
+  },
+  {
+    "customerId": "CUS004",
+    "name": "Sneha Patel",
+    "phone": "9876543213",
+    "email": "sneha@gmail.com",
+    "address": {
+      "area": "Jayanagar",
+      "city": "Bangalore",
+      "pincode": "560011"
+    },
+    "preferredCategories": ["Fruits", "Packaged Food"]
+  },
+  {
+    "customerId": "CUS005",
+    "name": "Vikram Singh",
+    "phone": "9876543214",
+    "email": "vikram@gmail.com",
+    "address": {
+      "area": "Electronic City",
+      "city": "Bangalore",
+      "pincode": "560100"
+    },
+    "preferredCategories": ["Household", "Personal Care"]
+  },
+  {
+    "customerId": "CUS006",
+    "name": "Ananya Rao",
+    "phone": "9876543215",
+    "email": "ananya@gmail.com",
+    "address": {
+      "area": "Koramangala",
+      "city": "Bangalore",
+      "pincode": "560095"
+    },
+    "preferredCategories": ["Dairy", "Fruits", "Beverages"]
+  },
+  {
+    "customerId": "CUS007",
+    "name": "Karthik Nair",
+    "phone": "9876543216",
+    "email": "karthik@gmail.com",
+    "address": {
+      "area": "Marathahalli",
+      "city": "Bangalore",
+      "pincode": "560037"
+    },
+    "preferredCategories": ["Snacks", "Packaged Food"]
+  },
+  {
+    "customerId": "CUS008",
+    "name": "Meera Joshi",
+    "phone": "9876543217",
+    "email": "meera@gmail.com",
+    "address": {
+      "area": "Malleshwaram",
+      "city": "Bangalore",
+      "pincode": "560003"
+    },
+    "preferredCategories": ["Staples", "Dairy"]
+  },
+  {
+    "customerId": "CUS009",
+    "name": "Rohan Das",
+    "phone": "9876543218",
+    "email": "rohan@gmail.com",
+    "address": {
+      "area": "HSR Layout",
+      "city": "Bangalore",
+      "pincode": "560102"
+    },
+    "preferredCategories": ["Beverages", "Snacks"]
+  },
+  {
+    "customerId": "CUS010",
+    "name": "Divya Menon",
+    "phone": "9876543219",
+    "email": "divya@gmail.com",
+    "address": {
+      "area": "Banashankari",
+      "city": "Bangalore",
+      "pincode": "560085"
+    },
+    "preferredCategories": ["Vegetables", "Fruits"]
+  },
+  {
+    "customerId": "CUS011",
+    "name": "Aarav Gupta",
+    "phone": "9876543220",
+    "email": "aarav@gmail.com",
+    "address": {
+      "area": "Bellandur",
+      "city": "Bangalore",
+      "pincode": "560103"
+    },
+    "preferredCategories": ["Personal Care", "Household"]
+  },
+  {
+    "customerId": "CUS012",
+    "name": "Pooja Verma",
+    "phone": "9876543221",
+    "email": "pooja@gmail.com",
+    "address": {
+      "area": "Rajajinagar",
+      "city": "Bangalore",
+      "pincode": "560010"
+    },
+    "preferredCategories": ["Staples", "Packaged Food"]
+  },
+  {
+    "customerId": "CUS013",
+    "name": "Nikhil Shetty",
+    "phone": "9876543222",
+    "email": "nikhil@gmail.com",
+    "address": {
+      "area": "Yelahanka",
+      "city": "Bangalore",
+      "pincode": "560064"
+    },
+    "preferredCategories": ["Dairy", "Snacks"]
+  },
+  {
+    "customerId": "CUS014",
+    "name": "Ishita Bose",
+    "phone": "9876543223",
+    "email": "ishita@gmail.com",
+    "address": {
+      "area": "JP Nagar",
+      "city": "Bangalore",
+      "pincode": "560078"
+    },
+    "preferredCategories": ["Fruits", "Beverages"]
+  },
+  {
+    "customerId": "CUS015",
+    "name": "Sanjay Rao",
+    "phone": "9876543224",
+    "email": "sanjay@gmail.com",
+    "address": {
+      "area": "Basavanagudi",
+      "city": "Bangalore",
+      "pincode": "560004"
+    },
+    "preferredCategories": ["Staples", "Vegetables"]
+  },
+  {
+    "customerId": "CUS016",
+    "name": "Kavya Iyer",
+    "phone": "9876543225",
+    "email": "kavya@gmail.com",
+    "address": {
+      "area": "Vijayanagar",
+      "city": "Bangalore",
+      "pincode": "560040"
+    },
+    "preferredCategories": ["Personal Care", "Dairy"]
+  },
+  {
+    "customerId": "CUS017",
+    "name": "Manoj Yadav",
+    "phone": "9876543226",
+    "email": "manoj@gmail.com",
+    "address": {
+      "area": "Kengeri",
+      "city": "Bangalore",
+      "pincode": "560060"
+    },
+    "preferredCategories": ["Household", "Staples"]
+  },
+  {
+    "customerId": "CUS018",
+    "name": "Riya Kapoor",
+    "phone": "9876543227",
+    "email": "riya@gmail.com",
+    "address": {
+      "area": "Sarjapur",
+      "city": "Bangalore",
+      "pincode": "560035"
+    },
+    "preferredCategories": ["Snacks", "Fruits"]
+  },
+  {
+    "customerId": "CUS019",
+    "name": "Aditya Mishra",
+    "phone": "9876543228",
+    "email": "aditya@gmail.com",
+    "address": {
+      "area": "Hebbal",
+      "city": "Bangalore",
+      "pincode": "560024"
+    },
+    "preferredCategories": ["Beverages", "Packaged Food"]
+  },
+  {
+    "customerId": "CUS020",
+    "name": "Neha Kulkarni",
+    "phone": "9876543229",
+    "email": "neha@gmail.com",
+    "address": {
+      "area": "Hennur",
+      "city": "Bangalore",
+      "pincode": "560043"
+    },
+    "preferredCategories": ["Vegetables", "Dairy", "Fruits"]
+  }
+]

@@ -1,0 +1,83 @@
+
+[
+  {
+    "categoryId": "CAT001",
+    "categoryName": "Dairy",
+    "description": "Milk and dairy products",
+    "details": {
+      "aisle": "A1",
+      "storage": "Refrigerated"
+    },
+    "products": ["Milk", "Butter", "Cheese", "Curd"]
+  },
+  {
+    "categoryId": "CAT002",
+    "categoryName": "Fruits",
+    "description": "Fresh seasonal fruits",
+    "details": {
+      "aisle": "A2",
+      "storage": "Normal"
+    },
+    "products": ["Apple", "Banana", "Orange", "Grapes"]
+  },
+  {
+    "categoryId": "CAT003",
+    "categoryName": "Vegetables",
+    "description": "Fresh vegetables",
+    "details": {
+      "aisle": "A3",
+      "storage": "Normal"
+    },
+    "products": ["Tomato", "Potato", "Onion", "Carrot"]
+  },
+  {
+    "categoryId": "CAT004",
+    "categoryName": "Staples",
+    "description": "Daily cooking essentials",
+    "details": {
+      "aisle": "A4",
+      "storage": "Dry"
+    },
+    "products": ["Rice", "Wheat Flour", "Dal", "Sugar"]
+  },
+  {
+    "categoryId": "CAT005",
+    "categoryName": "Snacks",
+    "description": "Packaged snacks and chips",
+    "details": {
+      "aisle": "A5",
+      "storage": "Normal"
+    },
+    "products": ["Chips", "Biscuits", "Namkeen", "Popcorn"]
+  },
+  {
+    "categoryId": "CAT006",
+    "categoryName": "Beverages",
+    "description": "Drinks and refreshments",
+    "details": {
+      "aisle": "A6",
+      "storage": "Normal"
+    },
+    "products": ["Juice", "Soft Drinks", "Tea", "Coffee"]
+  },
+  {
+    "categoryId": "CAT007",
+    "categoryName": "Personal Care",
+    "description": "Personal hygiene products",
+    "details": {
+      "aisle": "A7",
+      "storage": "Normal"
+    },
+    "products": ["Soap", "Shampoo", "Toothpaste", "Face Wash"]
+  },
+  {
+    "categoryId": "CAT008",
+    "categoryName": "Household",
+    "description": "Household cleaning essentials",
+    "details": {
+      "aisle": "A8",
+      "storage": "Dry"
+    },
+    "products": ["Detergent", "Floor Cleaner", "Dishwash", "Tissue"]
+  }
+]

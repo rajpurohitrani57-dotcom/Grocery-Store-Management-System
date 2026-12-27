@@ -1,0 +1,113 @@
+
+[
+  {
+    "supplierId": "SUP001",
+    "name": "Fresh Dairy Distributors",
+    "phone": "9876501001",
+    "email": "freshdairy@gmail.com",
+    "address": {
+      "area": "Yeshwanthpur",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Milk", "Butter", "Cheese"]
+  },
+  {
+    "supplierId": "SUP002",
+    "name": "Green Farm Suppliers",
+    "phone": "9876501002",
+    "email": "greenfarm@gmail.com",
+    "address": {
+      "area": "KR Market",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Tomato", "Potato", "Onion"]
+  },
+  {
+    "supplierId": "SUP003",
+    "name": "Fruit Basket Wholesale",
+    "phone": "9876501003",
+    "email": "fruitbasket@gmail.com",
+    "address": {
+      "area": "Yelahanka",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Apple", "Banana", "Orange", "Grapes"]
+  },
+  {
+    "supplierId": "SUP004",
+    "name": "Daily Needs Traders",
+    "phone": "9876501004",
+    "email": "dailyneeds@gmail.com",
+    "address": {
+      "area": "Rajajinagar",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Rice", "Wheat Flour", "Sugar", "Dal"]
+  },
+  {
+    "supplierId": "SUP005",
+    "name": "Snack World Distributors",
+    "phone": "9876501005",
+    "email": "snackworld@gmail.com",
+    "address": {
+      "area": "Peenya",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Chips", "Biscuits", "Namkeen"]
+  },
+  {
+    "supplierId": "SUP006",
+    "name": "Beverage Hub",
+    "phone": "9876501006",
+    "email": "beveragehub@gmail.com",
+    "address": {
+      "area": "Whitefield",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Juice", "Soft Drinks", "Tea", "Coffee"]
+  },
+  {
+    "supplierId": "SUP007",
+    "name": "Care Plus Distributors",
+    "phone": "9876501007",
+    "email": "careplus@gmail.com",
+    "address": {
+      "area": "Jayanagar",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Soap", "Shampoo", "Toothpaste"]
+  },
+  {
+    "supplierId": "SUP008",
+    "name": "Home Essentials Wholesale",
+    "phone": "9876501008",
+    "email": "homeessentials@gmail.com",
+    "address": {
+      "area": "Electronic City",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Detergent", "Floor Cleaner", "Dishwash"]
+  },
+  {
+    "supplierId": "SUP009",
+    "name": "Organic Harvest",
+    "phone": "9876501009",
+    "email": "organicharvest@gmail.com",
+    "address": {
+      "area": "Sarjapur",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Organic Rice", "Organic Vegetables", "Organic Fruits"]
+  },
+  {
+    "supplierId": "SUP010",
+    "name": "Smart Grocery Wholesale",
+    "phone": "9876501010",
+    "email": "smartgrocery@gmail.com",
+    "address": {
+      "area": "Bommanahalli",
+      "city": "Bangalore"
+    },
+    "suppliedProducts": ["Packaged Food", "Cooking Oil", "Spices"]
+  }
+]
