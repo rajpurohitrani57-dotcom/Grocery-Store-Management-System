@@ -8,14 +8,37 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// MongoDB Connection
-mongoose.connect(process.env.MONGO_URI)
-    .then(() => {
-        console.log("MongoDB Connected Successfully");
-    })
-    .catch((error) => {
-        console.log("MongoDB Connection Error:", error);
-    });
+// Connect to MongoDB and reuse the connection
+let connectionPromise;
+
+async function connectDB() {
+    if (mongoose.connection.readyState === 1) return;
+
+    if (!process.env.MONGO_URI) {
+        throw new Error("MONGO_URI environment variable is missing");
+    }
+
+    if (!connectionPromise) {
+        connectionPromise = mongoose.connect(process.env.MONGO_URI)
+            .catch((error) => {
+                connectionPromise = null;
+                throw error;
+            });
+    }
+
+    await connectionPromise;
+}
+
+// Ensure database is connected before API requests
+app.use(async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        console.error("MongoDB Error:", error);
+        res.status(500).json({ message: "Database connection failed" });
+    }
+});
 
 // Import Routes
 const productRoutes = require("./routes/productRoutes");
@@ -24,27 +47,22 @@ const orderRoutes = require("./routes/orderRoutes");
 const categoryRoutes = require("./routes/categoryRoutes");
 const supplierRoutes = require("./routes/supplierRoutes");
 
-// Use Routes
+// API Routes
 app.use("/api/products", productRoutes);
 app.use("/api/customers", customerRoutes);
 app.use("/api/orders", orderRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/suppliers", supplierRoutes);
 
-// Home Route
 app.get("/", (req, res) => {
     res.send("Grocery Store Management System API is Running!");
 });
 
-// Export Express app for Vercel
+// Export for Vercel
 module.exports = app;
 
 // Local development
 if (require.main === module) {
-    mongoose.connect(process.env.MONGO_URI)
-        .then(() => console.log("MongoDB Connected Successfully"))
-        .catch((error) => console.log("MongoDB Connection Error:", error));
-
     app.listen(5000, () => {
         console.log("Server running on port 5000");
     });
